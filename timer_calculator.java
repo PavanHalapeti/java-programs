@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class timer_calculator{
-    public void main(String[] args){
+    public static void main(String[] args){
         Scanner sc=new Scanner(System.in);
         System.out.println("---555 timer calculator---");
 
