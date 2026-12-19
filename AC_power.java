@@ -1,4 +1,4 @@
-import java.util.Locale;
+import java.util.*;
 
 public class AC_power {
     private double v, i, angle;
