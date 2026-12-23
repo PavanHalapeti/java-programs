@@ -1,64 +1,116 @@
-# Java Programs
+# ☕ Java Programs
 
-A collection of Java programs covering core programming fundamentals, object-oriented programming (OOP), electronics engineering calculators, GUI applications, multithreading, and file handling.
+A collection of Java programs covering Core Java, programming fundamentals, Object-Oriented Programming (OOP), engineering calculations, GUI applications, multithreading, and file handling.
 
----
-
-## Programs List
-
-| # | Program | File | Description |
-| :- | :--- | :--- | :--- |
-| 1 | **555 Timer Frequency Calculator** | `time_calculator.java` | Calculates output frequency (Hz) and duty cycle (%) for an NE555 timer in astable mode using $R_1$, $R_2$, and $C$. |
-| 2 | *More coming soon...* | — | — |
+This repository documents my journey of learning Java through practical implementations, experiments, and problem-solving.
 
 ---
 
-## Prerequisites
+## 📂 Programs List
 
-* **Java Development Kit (JDK)** 8 or higher installed and configured in system `PATH`.
-
----
-
-## How to Compile and Run
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/PavanHalapeti/java-programs.git](https://github.com/PavanHalapeti/java-programs.git)
-   cd java-programs
-   ```
-
-2. **Compile any `.java` file:**
-   ```bash
-   javac <FileName>.java
-   ```
-   *(Example: `javac time_calculator.java`)*
-
-3. **Run the compiled program:**
-   ```bash
-   java <FileName>
-   ```
-   *(Example: `java time_calculator`)*
+| # | Program | File Name | Description |
+|---|---|---|---|
+| 1 | 555 Timer Frequency Calculator | `timer_calculator.java` | Calculates frequency and duty cycle of a 555 timer in astable mode. |
+| 2 | AC Power Calculator | `AC_power.java` | Performs AC electrical power calculations. |
+| 3 | Faculty Management | `faculty_id.java` | Demonstrates classes, objects, and faculty information management. |
+| 4 | Simple Calculator | `mycalculator.java` | GUI-based calculator using Java. |
+| 5 | Rock Paper Scissors | `rock_paper_scissor.java` | Interactive Rock Paper Scissors game. |
+| 6 | Multithreading Example | `ThreadEx.java` | Demonstrates thread creation and execution in Java. |
+| 7 | Traffic Light Simulator | `TrafficLightSimulator.java` | Simulates traffic light operations using Java GUI. |
+| 8 | File Creation | `FileCreation.java` | Demonstrates file creation and basic Java file handling. |
 
 ---
 
-## Topics Covered
+## 🛠️ Technologies & Concepts
 
-* Input/Output handling (`Scanner`, formatted output with `printf`)
-* Control structures & mathematical computations
-* Classes, objects, constructors, inheritance, and polymorphism
-* Exception handling, multithreading, file I/O, and Swing/AWT GUIs
-
----
-
-## Developer
-
-* **Name:** Pavan Halapeti
-* **Department:** Electronics and Instrumentation Engineering (EIE)
-* **Institution:** Dr. Ambedkar Institute of Technology, Bengaluru
-* **GitHub:** [@PavanHalapeti](https://github.com/PavanHalapeti)
+- **Programming Language:** Java
+- **Core Java:** Variables, data types, operators, and control statements.
+- **Object-Oriented Programming:** Classes, objects, constructors, and methods.
+- **GUI Development:** Java Swing and AWT.
+- **Multithreading:** Thread creation and execution.
+- **File Handling:** File creation and Java I/O operations.
+- **Engineering Applications:** Electrical calculations and 555 timer circuits.
+- **Problem Solving:** Logical thinking and mathematical computations.
 
 ---
 
-## Disclaimer
+## ⚙️ Prerequisites
 
-> This repository is created strictly for **educational and academic learning purposes** (laboratory practice and coursework reference). While every effort has been made to ensure accuracy, the code is provided *"as is"* without warranty of any kind. Students are encouraged to understand and write their own implementations rather than copying directly for academic submissions.
+Before running these programs, make sure you have:
+
+- Java Development Kit (JDK 8 or higher).
+- A Java-compatible IDE such as VS Code, IntelliJ IDEA, or Eclipse.
+- Command Prompt or Terminal.
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/PavanHalapeti/java-programs.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd java-programs
+```
+
+### 3. Compile a Java Program
+
+```bash
+javac timer_calculator.java
+```
+
+### 4. Run the Program
+
+```bash
+java timer_calculator
+```
+
+**Note:** Replace `timer_calculator` with the corresponding Java class name when executing other programs.
+
+---
+
+## 🎯 Repository Objectives
+
+- Strengthen Java programming fundamentals.
+- Develop logical thinking and problem-solving skills.
+- Understand Object-Oriented Programming concepts.
+- Explore GUI development and multithreading.
+- Apply programming concepts to practical engineering problems.
+- Build a collection of Java programs through continuous practice.
+
+---
+
+## 📈 Future Updates
+
+This repository is continuously evolving.
+
+More Java programs, experiments, and practical implementations will be added as I continue learning and improving my programming skills.
+
+---
+
+## 👨‍💻 Developer
+
+**Pavan Halapeti**
+
+Electronics & Communication Engineering Student  
+Dr. Ambedkar Institute of Technology, Bengaluru
+
+- GitHub: [@PavanHalapeti](https://github.com/PavanHalapeti)
+- LinkedIn: [Pavan Halapeti](https://linkedin.com/in/pavan-halapeti/)
+
+---
+
+## 📌 Disclaimer
+
+This repository is intended for educational and academic learning purposes. The programs are shared to demonstrate programming concepts and practical implementations.
+
+---
+
+⭐ If you find this repository useful, consider giving it a star!
+
+**Built with Java | Learning • Practicing • Building**
